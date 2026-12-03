@@ -1,4 +1,8 @@
 stm32cube-expansion-crypto
-Chap02_Crypto/CryptoTP/Debug
-Chap02_Crypto/
+# Chap02_Crypto/
+Chap02_Crypto/CryptoHW_Lab/Debug
+Chap02_Crypto/CryptoLib_Lab/Debug
+Chap02_Crypto/stm32_crypto_tool/rsa_keys
 Chap02_Crypto/venv
+Chap02_Crypto/venv
+Chap02_Crypto/utils
