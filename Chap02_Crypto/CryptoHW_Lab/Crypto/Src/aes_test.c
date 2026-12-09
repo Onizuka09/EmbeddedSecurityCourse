@@ -12,6 +12,7 @@ extern CRYP_HandleTypeDef hcryp;
 
 __ALIGN_BEGIN static const uint32_t pKeyAES[4] __ALIGN_END = { 0x2B7E1516,
 		0x28AED2A6, 0xABF71588, 0x09CF4F3C };
+
 uint32_t input_data[4] = { 0x6bc1bee2, 0x2e409f96, 0xe93d7e11, 0x7393172a };
 uint32_t nist_expected_output[4]={0x3AD77BB4     , 0xD7A3660       ,0xA89ECAF3      ,0x2466EF97};
 
@@ -44,8 +45,7 @@ void Test_AES_ECB() {
 		Error_Handler();
 	}
 
-	if (HAL_CRYP_Encrypt(&hcryp, (uint32_t*) input_data, sizeof(input_data),
-			(uint32_t*) encrypted_data, 1000) != HAL_OK) {
+	if (HAL_CRYP_Encrypt(&hcryp, (uint32_t*) input_data, sizeof(input_data)/sizeof(uint32_t),(uint32_t*) encrypted_data, 1000) != HAL_OK) {
 		Error_Handler();
 	}
 	printf("Encrypted data: \n\r");
@@ -81,8 +81,8 @@ void Test_AES_ECB() {
 	hcryp.Init.Algorithm = CRYP_AES_ECB;
 	hcryp.Init.DataWidthUnit = CRYP_DATAWIDTHUNIT_BYTE;
 	hcryp.Init.KeyMode = CRYP_KEYMODE_NORMAL;
-	memset(input_data2, (INPUT_DATA_2_SIZE - SECRET_MESSAGE_LEN),
-	INPUT_DATA_2_SIZE);
+	// PKCS#7 padding
+	memset(input_data2, (INPUT_DATA_2_SIZE - SECRET_MESSAGE_LEN),INPUT_DATA_2_SIZE);
 	memcpy(input_data2, SECRET_MESSAGE, SECRET_MESSAGE_LEN);
 	if (HAL_CRYP_Init(&hcryp) != HAL_OK) {
 		Error_Handler();
@@ -93,7 +93,6 @@ void Test_AES_ECB() {
 		Error_Handler();
 	}
 	printf("Encrypted data: \n\r");
-	//	5f9901a07619c4f782ddfb6db028f9ed
 
 	printf("0x");
 	for (int i = 0; i < 16; i++) {

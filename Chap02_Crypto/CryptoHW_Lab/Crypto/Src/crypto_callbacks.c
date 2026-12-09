@@ -12,10 +12,10 @@ extern PKA_HandleTypeDef hpka;
 
 
 
-volatile uint8_t hal_hash_EndOfProcess = 0;
 volatile uint8_t hal_pka_ErrorCallback = 0;
 volatile uint8_t hal_pka_EndOfProcess = 0;
 
+volatile uint8_t hal_hash_EndOfProcess = 0;
 
 void HAL_HASH_ErrorCallback(HASH_HandleTypeDef *hhash){
 	printf("hash operation error \n\r");
