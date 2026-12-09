@@ -99,6 +99,11 @@ void Test_AES_ECB() {
 		printf("%02X", encrypted_data2[i]);
 	}
 	printf("\n\r");
+	printf("messgae \n\r");
+	 for (int i = 0 ; i<16 ; i++ ){
+		 printf("%02X", input_data2[i]);
+	 }
+	printf("\n\r");
 	if (HAL_CRYP_Decrypt(&hcryp, (uint32_t*) encrypted_data2,
 			sizeof(encrypted_data2), (uint32_t*) decrypted_data2, 1000)
 			!= HAL_OK) {

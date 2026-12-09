@@ -24,8 +24,8 @@ __ALIGN_BEGIN uint32_t nist_expected_output[INPUT_DATA_SIZE] __ALIGN_END = {
 /*  LAB 2: AES-ECB Message Encryption*/
 
 #define INPUT_DATA_SIZE 16
-__ALIGN_BEGIN static const uint8_t pKeyAES2[INPUT_DATA_SIZE] __ALIGN_END =
-{	0xde ,0xad ,0xbe ,0xef, 0xde ,0xad ,0xbe, 0xef , 0xde ,0xad ,0xbe, 0xef , 0xde ,0xad ,0xbe ,0xef};
+__ALIGN_BEGIN static const uint32_t pKeyAES2[4] __ALIGN_END = { 0xdeadbeef,
+		0xdeadbeef, 0xdeadbeef, 0xdeadbeef };
 
 #define SECRET_MESSAGE "Hello World!"
 #define SECRET_MESSAGE_LEN 12
