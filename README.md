@@ -1,8 +1,7 @@
 # EmbeddedSecurityCourse
 Course repository for Embedded Security: lecture material, hands-on labs on STM32 boards, helper tools and the final mini-project.
 
-The course is or
-The course is structured into 5 lessons: 
+The course is structured into 6 lessons: 
 - Lesson 1: Overview about embedded security
 - Lesson 2: Cryptography
 - Lesson 3: Static protections 
