@@ -6,13 +6,14 @@ This Lesson covers the cryptographic primitives used in embedded security and ho
 
 ```
 Lesson02_Crypto/
-├── Labs/                   #   Hands-on labs 
-│   ├── CryptoLib_Lab/      #   Software crypto library on STM32F407
-│   ├── CryptoHW_Lab/       #   Hardware crypto accelerators on STM32U585
-│   ├── resources/          #   header file contains keys and definitions used during the Lab. 
-│   └── stm32_crypto_tool/  #   Python utility scripts used to verify lab results
-├── Quiz_1_chap2.pdf        #   Chapter quiz
-└── presentation.pptx       #  presnetation for lesson 2 
+├── Labs/                                 #   Hands-on labs 
+│   ├── CryptoLib_Lab/                    #   Software crypto library on STM32F407
+│   ├── CryptoHW_Lab/                     #   Hardware crypto accelerators on STM32U585
+│   ├── resources/                        #   header file contains keys and definitions used during the Lab. 
+│   └── stm32_crypto_tool/                #   Python utility scripts used to verify lab results
+├── Quiz_1_chap2.pdf                      #   Chapter quiz
+├── EmbeddedSecurity-Chapter~2.pptx       #   presnetation for lesson 2 (pdf)
+└── EmbeddedSecurity-Chapter~2.pptx       #   presnetation for lesson 2 (pptx) 
 ```
 
 ## Topics
