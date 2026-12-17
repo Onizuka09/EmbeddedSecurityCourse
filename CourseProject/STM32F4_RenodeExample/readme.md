@@ -89,6 +89,11 @@ mach create
 ```bash
 machine LoadPlatformDescription @platforms/boards/stm32f4_discovery.repl
 ```
+- Load other peripherals (Red LED PD14) attached to the MCU
+```bash
+machine LoadPlatformDescription @renode/simulation_peripherals.repl
+```
+
 - Load the firmware 
 ```bash
 sysbus LoadELF @build/STM32F4_RenodeExample.elf
@@ -102,9 +107,14 @@ showAnalyzer sysbus.usart2
 start
 ```
 - Read LED status PD14 (run this multiple times)
+```bash
+sysbus.gpioPortD.redLed State
 ```
-sysbus ReadDoubleWord 0x40020C14
+- We can also enable logging to see every change to the state of the LED
+```bash
+logLevel -1 sysbus.gpioPortD.redLed
 ```
+
 
 ![alt text](../../Pics/renodeLEDStatus.png)
 

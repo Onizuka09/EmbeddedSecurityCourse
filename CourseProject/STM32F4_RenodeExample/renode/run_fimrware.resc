@@ -4,6 +4,9 @@ mach create
 # Load STM32F4 Discovery platform
 machine LoadPlatformDescription @platforms/boards/stm32f4_discovery.repl
 
+# Load the other peripherals attached to MCU (LED PD14) 
+machine LoadPlatformDescription @renode/simulation_peripherals.repl
+
 # Load firmware
 sysbus LoadELF @build/STM32F4_RenodeExample.elf
 

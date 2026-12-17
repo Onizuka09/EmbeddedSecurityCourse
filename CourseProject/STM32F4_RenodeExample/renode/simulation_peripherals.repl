@@ -1,0 +1,4 @@
+redLed: Miscellaneous.LED @ gpioPortD 14
+
+gpioPortD:
+    14 -> redLed@0
