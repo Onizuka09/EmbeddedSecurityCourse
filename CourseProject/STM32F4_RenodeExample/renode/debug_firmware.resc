@@ -1,0 +1,17 @@
+# Create machine
+mach create
+
+# Load STM32F4 Discovery platform
+machine LoadPlatformDescription @platforms/boards/stm32f4_discovery.repl
+
+# Load firmware
+sysbus LoadELF @build/STM32F4_RenodeExample.elf false
+
+# Open UART terminal
+showAnalyzer sysbus.usart2
+
+# Start firmware
+machine StartGdbServer 3333
+
+ 
+

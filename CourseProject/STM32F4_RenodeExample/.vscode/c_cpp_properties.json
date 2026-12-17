@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/middleware/**",
+                "${workspaceFolder}/middleware/STM32_Cryptographic/include",
+                "${workspaceFolder}/middleware/STM32_Cryptographic/include/**",
+                "${workspaceFolder}/Core/Inc/*",
+                "${workspaceFolder}/Core/Src/*",
+                "${workspaceFolder}/Drivers/CMSIS/Include/*",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32F4xx/Include/*",
+                "${workspaceFolder}/Drivers/STM32F4xx_HAL_Driver/Inc/*",
+            ],
+            "defines": [
+                "DSTM32F407xx"
+            ],
+            "compilerPath": "/opt/st/stm32cubeclt_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+            "cStandard": "c17",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "linux-clang-arm"
+        }
+    ],
+    "version": 4
+}
