@@ -1,8 +1,8 @@
 # STM32F4_RenodeExample 
-This is an example project on STM32F407 MCU that imports X-CUBE-CRYPTOLIB to perform AES crypto operation and tests the firmware using renode. <br>
-This is for people who do not own and STM32 board. <br>
-The project was created using CubeMX and uses CMake.<br>
-However it is possible to use STM32CubeIDE project, import the library as shown in the course, build the project using the IDE. A Debug directory is created where an `.elf` file is generated. You can use that and follow this guide. <br>
+- This is an example project on STM32F407 MCU that imports X-CUBE-CRYPTOLIB to perform AES crypto operation and tests the firmware using renode. <br>
+- This is for people who do not own and STM32 board. <br>
+- The project was created using CubeMX and uses CMake.<br>
+- However it is possible to use STM32CubeIDE project, import the library as shown in the course, build the project using the IDE. A Debug directory is created where an `.elf` file is generated. You can use that and follow this guide. <br>
 
 ## Renode overview 
 Renode is an open-source simulation framework from Antmicro for running and debugging embedded software on virtual hardware. Instead of flashing a physical board, you describe a machine (CPU, memory, peripherals) and run your real, unmodified firmware binary on it.
