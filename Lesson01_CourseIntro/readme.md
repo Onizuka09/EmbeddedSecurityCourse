@@ -18,4 +18,4 @@ Introductory chapter of the Embedded Security course. It presents the context, t
 
 ## Next
 
-Continue with [Chapter 2: Cryptography](../Lesson02_Crypto/readme.md).
+Continue with [Chapter 2: Cryptography](../Lesson02_Cryptography/readme.md).
