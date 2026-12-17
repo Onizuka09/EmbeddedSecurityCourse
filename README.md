@@ -13,9 +13,9 @@ The course is structured into 5 lessons:
 
 ```
 .
-├── Chap01_CourseIntro/     # Chapter 1: course introduction (slides)
-├── Chap02_Crypto/          # Chapter 2: cryptography on embedded devices (slides, labs, quiz and ressources)
-├── CourseProject/          # Mini-project statement and resouces
+├── Lesson01_CourseIntro/           # Chapter 1: course introduction (slides)
+├── Lesson02_Cryptography/          # Chapter 2: cryptography on embedded devices (slides, labs, quiz and ressources)
+├── CourseProject/                  # Course project requirments and sample project that uses Renode.
 ├── LICENSE
 └── README.md
 ```
