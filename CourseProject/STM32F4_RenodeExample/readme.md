@@ -147,7 +147,7 @@ renode renode/debug_firmware.resc
 3- Launch the debug session. <br>
 4- Debug control panel appear to step through the code (Step into/Setp out ....). 
 
-- **To reset** the debug session:
+**To reset** the debug session:
 - terminate the debug session
 - quit the renode session
 
