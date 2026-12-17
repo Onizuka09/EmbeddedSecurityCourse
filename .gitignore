@@ -1,9 +1,7 @@
 stm32cube-expansion-crypto
-# Chap02_Crypto/
-Chap02_Crypto/CryptoHW_Lab/Debug
-Chap02_Crypto/CryptoLib_Lab/Debug
-Chap02_Crypto/stm32_crypto_tool/rsa_keys
-Chap02_Crypto/venv
-Chap02_Crypto/venv
-Chap02_Crypto/utils
-LiveLAB/
+Lesson02_Crypto/Labs/CryptoHW_Lab/Debug
+Lesson02_Crypto/Labs/CryptoLib_Lab/Debug
+Lesson02_Crypto/Labs/stm32_crypto_tool/rsa_keys
+Lesson02_Crypto/Labs/stm32_crypto_tool/venv
+Lesson02_Crypto/Labs/LiveLAB
+CourseProject/STM32F4_RenodeExample/build
