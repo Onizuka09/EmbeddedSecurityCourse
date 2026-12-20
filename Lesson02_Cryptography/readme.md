@@ -30,4 +30,4 @@ Lesson02_Crypto/
 See the [Labs README](Labs/readme.md) for the description of each lab, the target boards and how to run them.
 
 ## Next
-Continue with [Lesson 3: Static protections ]().
+Continue with [Lesson 3: Static protections ](../Lesson03_StaticProtections/readme.md).
